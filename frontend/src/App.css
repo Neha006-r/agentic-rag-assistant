@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f4f5f7;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-width: 720px;
+  margin: 0 auto;
+  background: #fff;
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.06);
+}
+
+.header {
+  padding: 20px 24px;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+.header p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #888;
+}
+
+.chat {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 24px;
+}
+
+.empty-state {
+  color: #888;
+  font-size: 14px;
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.empty-state ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.message.user {
+  align-items: flex-end;
+}
+
+.message.assistant {
+  align-items: flex-start;
+}
+
+.bubble {
+  max-width: 80%;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+.message.user .bubble {
+  background: #2e4057;
+  color: #fff;
+  border-bottom-right-radius: 4px;
+}
+
+.message.assistant .bubble {
+  background: #f1f2f4;
+  color: #1f2937;
+  border-bottom-left-radius: 4px;
+}
+
+.bubble.thinking {
+  color: #999;
+  font-style: italic;
+}
+
+.trace {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.trace-item {
+  font-size: 12px;
+  color: #667;
+  background: #eef2f7;
+  border-radius: 8px;
+  padding: 4px 10px;
+  display: flex;
+  gap: 8px;
+}
+
+.trace-tool {
+  font-weight: 600;
+}
+
+.trace-input {
+  color: #888;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+  padding: 16px 24px;
+  border-top: 1px solid #eaeaea;
+}
+
+.input-row textarea {
+  flex: 1;
+  resize: none;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.input-row button {
+  background: #2e4057;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.input-row button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
